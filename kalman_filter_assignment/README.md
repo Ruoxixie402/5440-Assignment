@@ -4,7 +4,7 @@
 `kalman_filter.py` implements Kalman prediction and measurement update and RTS backward smoothing directly in NumPy. It returns the full sequences of state means and covariance matrices. Linear solves are used instead of explicit matrix inversion. The initial distribution is at x_0; the first observation measures x_1.
 
 ## Problem 2
-`analyst_price_target.py` uses the original instructor data in `price_target_data.py`, whose `dataList()` returns analyst targets, and the EM-estimated parameters reported on **Module 08, slide 55**:
+`analyst_price_target.py` uses the analyst price target data in `price_target_data.py`, whose `dataList()` returns analyst targets, and the EM-estimated parameters reported on **Module 08, slide 55**:
 
 ```python
 A = [[1.0, 0.466], [0.0, 0.292]]
