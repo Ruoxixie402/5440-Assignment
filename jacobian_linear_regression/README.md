@@ -3,7 +3,7 @@
 This directory contains the complete solution to the two 5-point problems.
 
 ## Problem 1: Proof
-Read [problem1_jacobian_proof.md](problem1_jacobian_proof.md). The argument derives (df_x(e_j)=\partial_j f(x)) from differentiability and identifies each standard-basis matrix column with the respective partial-derivative vector.
+Read [problem1_jacobian_proof.md](problem1_jacobian_proof.md). The argument derives \(df_x(e_j)=\partial_j f(x)\) from differentiability and identifies each standard-basis matrix column with the respective partial-derivative vector.
 
 ## Problem 2: Reproducible PyTorch example
 Run a multivariate linear regression as a neural network containing **one** `nn.Linear(3,1)` layer in `nn.Sequential`. Its activation is linear (the default identity). Use mini-batch `torch.optim.SGD` and `nn.MSELoss` to minimize squared error. Compare the fitted coefficients against the known data-generating coefficients and an ordinary least-squares benchmark obtained with `numpy.linalg.lstsq`.
